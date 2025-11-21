@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ℹ️ About - Facial Expression Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-smile-beam"></i>
+                <span>EmotionAI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="/webcam"><i class="fas fa-video"></i> Webcam</a></li>
+                <li><a href="/gallery"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="/about" class="active"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="about-section">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-info-circle"></i> About This Project
+            </h1>
+
+            <div class="about-content">
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-brain"></i> Technology</h2>
+                    <p>This facial expression recognition system uses deep learning and convolutional neural networks (CNN) to classify human emotions from facial images.</p>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-check"></i> TensorFlow & Keras</li>
+                        <li><i class="fas fa-check"></i> Computer Vision (OpenCV)</li>
+                        <li><i class="fas fa-check"></i> Deep Learning (CNN)</li>
+                        <li><i class="fas fa-check"></i> Flask Web Framework</li>
+                    </ul>
+                </div>
+
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-smile"></i> Detected Emotions</h2>
+                    <p>Our model can classify 7 distinct facial expressions:</p>
+                    <div class="emotion-list">
+                        <span class="emotion-tag" style="--emotion-color: #ff4444">😠 Angry</span>
+                        <span class="emotion-tag" style="--emotion-color: #44ff44">🤢 Disgust</span>
+                        <span class="emotion-tag" style="--emotion-color: #8844ff">😨 Fear</span>
+                        <span class="emotion-tag" style="--emotion-color: #ffaa00">😊 Happy</span>
+                        <span class="emotion-tag" style="--emotion-color: #4488ff">😢 Sad</span>
+                        <span class="emotion-tag" style="--emotion-color: #ff44ff">😮 Surprise</span>
+                        <span class="emotion-tag" style="--emotion-color: #888888">😐 Neutral</span>
+                    </div>
+                </div>
+
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-chart-line"></i> Model Performance</h2>
+                    <p>The model is trained on thousands of facial expression images with the following architecture:</p>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-layer-group"></i> Multiple Convolutional Layers</li>
+                        <li><i class="fas fa-compress-arrows-alt"></i> Max Pooling & Batch Normalization</li>
+                        <li><i class="fas fa-project-diagram"></i> Dense Layers with Dropout</li>
+                        <li><i class="fas fa-bullseye"></i> Softmax Classification</li>
+                    </ul>
+                </div>
+
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-users"></i> Group Project</h2>
+                    <p>This is a group project developed by a team of 5 students as part of Model Development coursework (10%).</p>
+                    <p><strong>Features:</strong></p>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-upload"></i> Single Image Analysis</li>
+                        <li><i class="fas fa-video"></i> Real-time Webcam Detection</li>
+                        <li><i class="fas fa-images"></i> Batch Processing Gallery</li>
+                        <li><i class="fas fa-chart-bar"></i> Detailed Emotion Probabilities</li>
+                    </ul>
+                </div>
+
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-code"></i> How It Works</h2>
+                    <ol class="steps-list">
+                        <li>
+                            <strong>Image Input:</strong> Upload an image or use webcam
+                        </li>
+                        <li>
+                            <strong>Preprocessing:</strong> Image is resized and normalized
+                        </li>
+                        <li>
+                            <strong>Feature Extraction:</strong> CNN extracts facial features
+                        </li>
+                        <li>
+                            <strong>Classification:</strong> Model predicts emotion with confidence
+                        </li>
+                        <li>
+                            <strong>Results:</strong> Display emotion with probability scores
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="about-card card-hover">
+                    <h2><i class="fas fa-rocket"></i> Future Enhancements</h2>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-mobile-alt"></i> Mobile App Integration</li>
+                        <li><i class="fas fa-users-cog"></i> Multi-face Detection</li>
+                        <li><i class="fas fa-language"></i> Multi-language Support</li>
+                        <li><i class="fas fa-database"></i> Emotion Analytics Dashboard</li>
+                        <li><i class="fas fa-cloud"></i> Cloud Deployment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 EmotionAI - Facial Expression Recognition</p>
+            <p>Built with ❤️ using TensorFlow, Flask, and Modern Web Technologies</p>
+        </div>
+    </footer>
+</body>
+</html>

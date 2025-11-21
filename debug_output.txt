@@ -1,0 +1,81 @@
+2025-11-19 10:51:44.614561: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "c:\Users\selvi\Downloads\face\debug_predictions.py", line 8, in <module>
+    from keras import models
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\__init__.py", line 7, in <module>
+    from keras import _tf_keras as _tf_keras
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\_tf_keras\__init__.py", line 1, in <module>
+    from keras._tf_keras import keras
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\_tf_keras\keras\__init__.py", line 7, in <module>
+    from keras import activations as activations
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\activations\__init__.py", line 7, in <module>
+    from keras.src.activations import deserialize as deserialize
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\__init__.py", line 1, in <module>
+    from keras.src import activations
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\activations\__init__.py", line 3, in <module>
+    from keras.src.activations.activations import celu
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\activations\activations.py", line 1, in <module>
+    from keras.src import backend
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\__init__.py", line 1, in <module>
+    from keras.src.backend.config import backend
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\config.py", line 448, in <module>
+    set_nnx_enabled(_NNX_ENABLED)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\config.py", line 249, in set_nnx_enabled
+    from keras.src.backend.common import global_state
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\common\__init__.py", line 2, in <module>
+    from keras.src.backend.common.dtypes import result_type
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\common\dtypes.py", line 5, in <module>
+    from keras.src.backend.common.variables import standardize_dtype
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\common\variables.py", line 11, in <module>
+    from keras.src.utils.module_utils import tensorflow as tf
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\utils\__init__.py", line 1, in <module>
+    from keras.src.utils.audio_dataset_utils import audio_dataset_from_directory
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\utils\audio_dataset_utils.py", line 4, in <module>
+    from keras.src.utils import dataset_utils
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\utils\dataset_utils.py", line 10, in <module>
+    from keras.src import tree
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\tree\__init__.py", line 1, in <module>
+    from keras.src.tree.tree_api import assert_same_paths
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\tree\tree_api.py", line 13, in <module>
+    from keras.src.tree import optree_impl as tree_impl
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\tree\optree_impl.py", line 13, in <module>
+    from tensorflow.python.trackable.data_structures import ListWrapper
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\__init__.py", line 49, in <module>
+    from tensorflow._api.v2 import __internal__
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\_api\v2\__internal__\__init__.py", line 13, in <module>
+    from tensorflow._api.v2.__internal__ import feature_column
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\_api\v2\__internal__\feature_column\__init__.py", line 8, in <module>
+    from tensorflow.python.feature_column.feature_column_v2 import DenseColumn # line: 1777
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\feature_column\feature_column_v2.py", line 38, in <module>
+    from tensorflow.python.feature_column import feature_column as fc_old
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\feature_column\feature_column.py", line 41, in <module>
+    from tensorflow.python.layers import base
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\layers\base.py", line 16, in <module>
+    from tensorflow.python.keras.legacy_tf_layers import base
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\keras\__init__.py", line 25, in <module>
+    from tensorflow.python.keras import models
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\keras\models.py", line 22, in <module>
+    from tensorflow.python.keras.engine import functional
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\keras\engine\functional.py", line 33, in <module>
+    from tensorflow.python.keras.engine import training as training_lib
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\keras\engine\training.py", line 44, in <module>
+    from tensorflow.python.keras import callbacks as callbacks_module
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\python\keras\callbacks.py", line 68, in <module>
+    import requests
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\__init__.py", line 164, in <module>
+    from .api import delete, get, head, options, patch, post, put, request
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\api.py", line 11, in <module>
+    from . import sessions
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 15, in <module>
+    from .adapters import HTTPAdapter
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 81, in <module>
+    _preloaded_ssl_context.load_verify_locations(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        extract_zipped_paths(DEFAULT_CA_BUNDLE_PATH)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+KeyboardInterrupt
+^C

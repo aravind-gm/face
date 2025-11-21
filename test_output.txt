@@ -1,0 +1,51 @@
+2025-11-18 15:29:17.514267: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-11-18 15:29:22.636624: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "c:\Users\selvi\Downloads\face\test_prediction.py", line 9, in <module>
+    import tensorflow as tf
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\tensorflow\__init__.py", line 468, in <module>
+    importlib.import_module("keras.src.optimizers")
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\__init__.py", line 7, in <module>
+    from keras import _tf_keras as _tf_keras
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\_tf_keras\__init__.py", line 1, in <module>
+    from keras._tf_keras import keras
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\_tf_keras\keras\__init__.py", line 7, in <module>
+    from keras import activations as activations
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\activations\__init__.py", line 7, in <module>
+    from keras.src.activations import deserialize as deserialize
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\__init__.py", line 8, in <module>
+    from keras.src import models
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\models\__init__.py", line 1, in <module>
+    from keras.src.models.functional import Functional
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\models\functional.py", line 16, in <module>
+    from keras.src.models.model import Model
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\models\model.py", line 14, in <module>
+    from keras.src.trainers import trainer as base_trainer
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\trainers\trainer.py", line 14, in <module>
+    from keras.src.trainers.data_adapters import data_adapter_utils
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\trainers\data_adapters\__init__.py", line 4, in <module>
+    from keras.src.trainers.data_adapters import array_data_adapter
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\trainers\data_adapters\array_data_adapter.py", line 7, in <module>
+    from keras.src.trainers.data_adapters import array_slicing
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\trainers\data_adapters\array_slicing.py", line 12, in <module>
+    import pandas
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\__init__.py", line 62, in <module>
+    from pandas.core.api import (
+    ...<62 lines>...
+    )
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\api.py", line 28, in <module>
+    from pandas.core.arrays import Categorical
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\arrays\__init__.py", line 7, in <module>
+    from pandas.core.arrays.boolean import BooleanArray
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1118, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1217, in get_data
+KeyboardInterrupt
+^C

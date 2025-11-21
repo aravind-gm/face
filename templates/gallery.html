@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📸 Gallery - Facial Expression Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-smile-beam"></i>
+                <span>EmotionAI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="/webcam"><i class="fas fa-video"></i> Webcam</a></li>
+                <li><a href="/gallery" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="/about"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="gallery-section">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-images"></i> Batch Analysis Gallery
+            </h1>
+
+            <div class="gallery-upload">
+                <input type="file" id="multiFileInput" accept="image/*" multiple hidden>
+                <button class="btn btn-gradient btn-large" onclick="document.getElementById('multiFileInput').click()">
+                    <i class="fas fa-folder-open"></i> Select Multiple Images
+                </button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="empty-gallery">
+                    <i class="fas fa-images"></i>
+                    <p>No images uploaded yet</p>
+                    <p class="subtext">Select multiple images to analyze their emotions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 EmotionAI - Facial Expression Recognition</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/gallery.js') }}"></script>
+</body>
+</html>

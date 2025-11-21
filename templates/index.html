@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎭 Facial Expression Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="emoji-float">😊</div>
+        <div class="emoji-float">😢</div>
+        <div class="emoji-float">😠</div>
+        <div class="emoji-float">😮</div>
+        <div class="emoji-float">😨</div>
+        <div class="emoji-float">🤢</div>
+        <div class="emoji-float">😐</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-smile-beam"></i>
+                <span>EmotionAI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="/webcam"><i class="fas fa-video"></i> Webcam</a></li>
+                <li><a href="/gallery"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="/about"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Facial Expression Recognition">
+                    Facial Expression Recognition
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="typing-text">AI-powered emotion detection using deep learning</span>
+                </p>
+                <div class="hero-badges">
+                    <span class="badge pulse">7 Emotions</span>
+                    <span class="badge pulse">Real-time</span>
+                    <span class="badge pulse">Deep Learning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-card card-hover">
+                <div class="upload-header">
+                    <h2><i class="fas fa-cloud-upload-alt"></i> Upload Image</h2>
+                    <p>Drag and drop or click to select an image</p>
+                </div>
+                
+                <div class="upload-zone" id="uploadZone">
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                    <div class="upload-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <p class="upload-text">Drag & Drop your image here</p>
+                    <p class="upload-subtext">or</p>
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        <i class="fas fa-folder-open"></i> Browse Files
+                    </button>
+                </div>
+
+                <div class="preview-container" id="previewContainer" style="display: none;">
+                    <img id="previewImage" alt="Preview">
+                    <button class="btn-close" onclick="clearPreview()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <button class="btn btn-gradient btn-large" id="analyzeBtn" style="display: none;" onclick="analyzeImage()">
+                    <i class="fas fa-brain"></i> Analyze Emotion
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-card" id="resultsCard" style="display: none;">
+                <div class="results-header">
+                    <h2><i class="fas fa-chart-bar"></i> Analysis Results</h2>
+                </div>
+                
+                <div class="emotion-result">
+                    <div class="emotion-main">
+                        <div class="emotion-emoji" id="emotionEmoji">😊</div>
+                        <div class="emotion-details">
+                            <h3 id="emotionName">Happy</h3>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="confidenceFill"></div>
+                            </div>
+                            <p class="confidence-text" id="confidenceText">Confidence: 95%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="all-emotions">
+                    <h4>All Emotion Probabilities</h4>
+                    <div class="emotion-bars" id="emotionBars"></div>
+                </div>
+
+                <button class="btn btn-secondary" onclick="clearPreview()">
+                    <i class="fas fa-redo"></i> Analyze Another
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="features-grid">
+                <div class="feature-card card-hover">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Powered</h3>
+                    <p>State-of-the-art deep learning model trained on thousands of facial expressions</p>
+                </div>
+                <div class="feature-card card-hover">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Real-time</h3>
+                    <p>Instant emotion detection with live webcam support for real-time analysis</p>
+                </div>
+                <div class="feature-card card-hover">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Accurate</h3>
+                    <p>High accuracy emotion classification across 7 different emotional states</p>
+                </div>
+                <div class="feature-card card-hover">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive</h3>
+                    <p>Works seamlessly on desktop, tablet, and mobile devices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emotion Grid -->
+    <section class="emotions-showcase">
+        <div class="container">
+            <h2 class="section-title">Detected Emotions</h2>
+            <div class="emotions-grid">
+                <div class="emotion-box" style="--emotion-color: #ff4444">
+                    <div class="emotion-icon">😠</div>
+                    <h4>Angry</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #44ff44">
+                    <div class="emotion-icon">🤢</div>
+                    <h4>Disgust</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #8844ff">
+                    <div class="emotion-icon">😨</div>
+                    <h4>Fear</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #ffaa00">
+                    <div class="emotion-icon">😊</div>
+                    <h4>Happy</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #4488ff">
+                    <div class="emotion-icon">😢</div>
+                    <h4>Sad</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #ff44ff">
+                    <div class="emotion-icon">😮</div>
+                    <h4>Surprise</h4>
+                </div>
+                <div class="emotion-box" style="--emotion-color: #888888">
+                    <div class="emotion-icon">😐</div>
+                    <h4>Neutral</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 EmotionAI - Facial Expression Recognition</p>
+            <p>Powered by Deep Learning & TensorFlow</p>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Analyzing emotions...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

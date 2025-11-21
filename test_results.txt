@@ -1,0 +1,81 @@
+2025-11-18 16:50:06.351702: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-11-18 16:50:09.247362: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-11-18 16:50:11.535091: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+Loading model: best_model_20251118_145700.h5
+
+======================================================================
+TESTING PREDICTIONS ON MULTIPLE IMAGES
+======================================================================
+
+ANGRY:
+  OK Predicted: angry      (0.1632)
+  OK Predicted: angry      (0.1632)
+  OK Predicted: angry      (0.1632)
+  OK Predicted: angry      (0.1632)
+  OK Predicted: angry      (0.1632)
+
+DISGUST:
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+
+FEAR:
+  X Predicted: angry      (0.1633)
+  X Predicted: angry      (0.1633)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1633)
+  X Predicted: angry      (0.1632)
+
+HAPPY:
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+
+NEUTRAL:
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1633)
+
+SAD:
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1633)
+  X Predicted: angry      (0.1632)
+
+SURPRISE:
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1633)
+  X Predicted: angry      (0.1632)
+  X Predicted: angry      (0.1632)
+
+======================================================================
+SUMMARY
+======================================================================
+Accuracy: 5/35 = 14.29%
+
+Prediction distribution:
+  angry: 35 predictions
+  disgust: 0 predictions
+  fear: 0 predictions
+  happy: 0 predictions
+  neutral: 0 predictions
+  sad: 0 predictions
+  surprise: 0 predictions
+Traceback (most recent call last):
+  File "c:\Users\selvi\Downloads\face\test_multiple_predictions.py", line 81, in <module>
+    print("\n\u2713 Model is working - showing varied predictions!")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\selvi\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
